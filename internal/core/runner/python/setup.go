@@ -21,7 +21,7 @@ import (
 var python_lib []byte
 
 const (
-	LIB_PATH = "/var/sandbox/sandbox-python"
+	LIB_PATH = "/home/andika/sandbox/sandbox-python"
 	LIB_NAME = "python.so"
 )
 

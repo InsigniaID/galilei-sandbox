@@ -10,7 +10,7 @@ import (
 )
 
 const (
-	LIB_PATH     = "/var/sandbox/sandbox-nodejs"
+	LIB_PATH     = "/home/andika/sandbox/sandbox-nodejs"
 	LIB_NAME     = "nodejs.so"
 	PROJECT_NAME = "nodejs-project"
 )

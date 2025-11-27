@@ -3,6 +3,7 @@
 package static
 
 var DEFAULT_PYTHON_LIB_REQUIREMENTS = []string{
+	"/python3",
 	"/usr/local/lib/python3.10",
 	"/usr/lib/python3.10",
 	"/usr/lib/python3",
